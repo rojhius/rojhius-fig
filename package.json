@@ -1,0 +1,77 @@
+{
+ "name": "rojhius-fig",
+ "productName": "Rojhius Fig",
+ "version": "1.1.0",
+ "description": "Editor de diseño de interfaces",
+ "author": "Jordi Espel",
+ "main": "main.js",
+ "private": true,
+ "scripts": {
+  "start": "electron .",
+  "dist": "electron-builder --win --x64"
+ },
+ "build": {
+  "appId": "com.jordiespel.rojhiusfig",
+  "productName": "Rojhius Fig",
+  "files": [
+   "main.js",
+   "preload.js",
+   "app/**/*"
+  ],
+  "directories": {
+   "output": "dist",
+   "buildResources": "build"
+  },
+  "electronLanguages": [
+   "es",
+   "en-US",
+   "ca"
+  ],
+  "win": {
+   "target": [
+    "nsis"
+   ],
+   "icon": "build/icon.ico"
+  },
+  "fileAssociations": [
+   {
+    "ext": "rfig",
+    "name": "Diseño de Rojhius Fig",
+    "role": "Editor"
+   }
+  ],
+  "nsis": {
+   "oneClick": false,
+   "perMachine": false,
+   "allowToChangeInstallationDirectory": true,
+   "createDesktopShortcut": true,
+   "createStartMenuShortcut": true,
+   "shortcutName": "Rojhius Fig",
+   "installerLanguages": [
+    "es_ES",
+    "en_US"
+   ],
+   "language": "3082",
+   "artifactName": "Rojhius-Fig-Instalador-${version}.${ext}"
+  },
+  "publish": null
+ },
+ "devDependencies": {
+  "@fontsource-variable/bricolage-grotesque": "^6.0.1",
+  "@fontsource-variable/caveat": "^6.0.1",
+  "@fontsource-variable/figtree": "^6.0.0",
+  "@fontsource-variable/inter": "^6.0.1",
+  "@fontsource-variable/jetbrains-mono": "^6.0.1",
+  "@fontsource-variable/lora": "^6.0.1",
+  "@fontsource-variable/montserrat": "^6.0.1",
+  "@fontsource-variable/playfair-display": "^6.0.1",
+  "@fontsource-variable/space-grotesk": "^6.0.1",
+  "@fontsource/abril-fatface": "^6.0.0",
+  "@fontsource/bebas-neue": "^6.0.0",
+  "@fontsource/dm-serif-display": "^6.0.0",
+  "electron": "^45.8.2",
+  "electron-builder": "^26.18.0",
+  "lucide-static": "^1.96.0",
+  "paper": "^0.17.1"
+ }
+}

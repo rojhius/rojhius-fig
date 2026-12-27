@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Rojhius Fig</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';img-src 'self' data: blob:;style-src 'self' 'unsafe-inline';font-src 'self' data:;connect-src 'self' data: blob:">
+<meta name="viewport" content="width=device-width"><link rel="icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header id="top">
+  <button id="menub" data-a="menu" title="Menú principal"><img src="icon.png" alt=""><i data-i="chevron-down"></i></button>
+  <button class="ic" data-a="run:undo" title="Deshacer (Ctrl+Z)"><i data-i="undo-2"></i></button><button class="ic" data-a="run:redo" title="Rehacer (Ctrl+Mayús+Z)"><i data-i="redo-2"></i></button>
+  <div id="fname"><input id="docname" spellcheck="false" aria-label="Nombre del diseño"><span id="saved"></span></div>
+  <button id="zoomb" data-a="zoommenu" title="Zoom"><span id="zoomv">100%</span><i data-i="chevron-down"></i></button>
+  <button class="ic" data-a="run:cmd" title="Buscar una acción (Ctrl+K)"><i data-i="search"></i></button>
+  <button class="btn ghost" data-a="run:export"><i data-i="download"></i>Exportar</button>
+  <button class="btn" data-a="run:play" title="Ver prototipo (F5)"><i data-i="play"></i>Ver prototipo</button>
+  <div class="wc"><button data-a="win:min" title="Minimizar"><i data-i="minus"></i></button><button data-a="win:full" title="Pantalla completa (F11)"><i data-i="expand"></i></button><button data-a="win:close" title="Cerrar" class="x"><i data-i="x"></i></button></div>
+</header>
+<main>
+  <aside id="left"><div class="tabs" id="ltabs"><button data-a="ltab:layers" class="on">Capas</button><button data-a="ltab:res">Recursos</button></div><div id="lbody"></div></aside>
+  <section id="mid">
+    <div id="stage" data-tool="move"><svg id="cv" xmlns="http://www.w3.org/2000/svg"></svg><svg id="ov" xmlns="http://www.w3.org/2000/svg"></svg><textarea id="ta" hidden spellcheck="false" aria-label="Editar texto"></textarea>
+      <div id="rulers" hidden><svg id="rh"></svg><svg id="rv"></svg><b></b></div></div>
+    <nav id="dock"></nav><div id="empty" hidden></div>
+  </section>
+  <aside id="right"><div class="tabs" id="rtabs"><button data-a="mode:design" class="on">Diseño</button><button data-a="mode:proto">Prototipo</button><button data-a="mode:code">Código</button></div><div id="props"></div></aside>
+</main>
+<nav id="mtabs"><button data-a="drawer:l"><i data-i="layers"></i>Capas</button><button data-a="drawer:r"><i data-i="sliders-horizontal"></i>Propiedades</button><button data-a="run:play"><i data-i="play"></i>Prototipo</button></nav>
+<div id="pop" hidden></div><div id="modal" hidden></div><div id="toast" role="status"></div>
+<section id="player" hidden></section>
+<section id="home" hidden></section>
+<section id="cover" class="cover"><div class="seeds"></div><img src="icon.png" alt=""><h1>Rojhius Fig</h1><p>Diseña, enlaza y enseña tus pantallas</p><small>Pulsa cualquier tecla para empezar</small></section>
+<script src="lib/paper-core.min.js"></script><script src="lib/icons.js"></script><script src="core.js"></script><script src="render.js"></script><script src="editor.js"></script><script src="ui.js"></script><script src="demo.js"></script><script src="extras.js"></script><script src="templates.js"></script><script src="app.js"></script>
+</body></html>
